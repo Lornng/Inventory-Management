@@ -1,0 +1,16 @@
+1. Create project with vite
+
+npm create vite@latest
+Project name: Emmed_Inventory
+Package name: emmed_inventory
+Select Framework: React
+Select Variant: TypeScript
+
+2. npm install
+
+
+3. Install dependencies
+npm install react-router-dom localforage uuid @types/uuid @types/react-router-dom
+npm install bootstrap react-bootstrap @types/react-bootstrap
+npm install react-icons
+
